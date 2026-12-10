@@ -1,4 +1,4 @@
-lxml==4.9.1
+lxml==6.1.0
 numpy==1.22.0
 matplotlib==3.3.4
 librosa==0.8.0
